@@ -20,8 +20,8 @@ export default function HomePage() {
     <>
       <section className="relative isolate overflow-hidden bg-charcoal text-white">
         <img
-          src={asset('images/hero.svg')}
-          alt="Diesel generator and commercial trucks, representative illustration"
+          src={asset('images/photos/generator-representative.jpg')}
+          alt="Diesel generator set, representative photo"
           className="absolute inset-0 -z-10 h-full w-full object-cover opacity-60"
           width="1600"
           height="900"
@@ -51,7 +51,7 @@ export default function HomePage() {
                 className="group block overflow-hidden rounded-xl bg-white shadow-md ring-1 ring-charcoal/10 transition-shadow hover:shadow-xl focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-amber"
               >
                 <div className="aspect-[16/9] overflow-hidden bg-charcoal/5">
-                  <img src={asset(c.image)} alt={`${c.name} category, representative image`} width="800" height="450" loading={i ? 'lazy' : 'eager'} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <img src={asset(c.image)} alt={c.photoAlt} width="800" height="450" loading={i ? 'lazy' : 'eager'} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 </div>
                 <div className="p-6">
                   <h2 className="text-2xl font-extrabold text-charcoal">{c.title}</h2>

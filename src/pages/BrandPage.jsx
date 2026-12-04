@@ -39,14 +39,14 @@ export default function BrandPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
           <figure className="overflow-hidden rounded-xl bg-charcoal/5 shadow-lg ring-1 ring-charcoal/10">
             <img
-              src={asset(brand.image ?? category.image)}
-              alt={`${brand.name} ${isTruck ? 'truck' : 'diesel generator'} illustration`}
+              src={asset(brand.image)}
+              alt={brand.photoAlt}
               width="800"
               height="600"
               className="aspect-[4/3] w-full object-cover"
             />
             <figcaption className="px-4 py-3 text-sm text-charcoal/70">
-              Illustration for {brand.name}. It is not a photo of a specific model.
+              {brand.photoCaption}
             </figcaption>
           </figure>
 
