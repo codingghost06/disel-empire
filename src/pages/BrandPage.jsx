@@ -39,14 +39,14 @@ export default function BrandPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
           <figure className="overflow-hidden rounded-xl bg-charcoal/5 shadow-lg ring-1 ring-charcoal/10">
             <img
-              src={asset(category.image)}
-              alt={`${brand.name} ${isTruck ? 'truck' : 'diesel generator'}, representative image`}
+              src={asset(brand.image ?? category.image)}
+              alt={`${brand.name} ${isTruck ? 'truck' : 'diesel generator'} illustration`}
               width="800"
               height="600"
               className="aspect-[4/3] w-full object-cover"
             />
             <figcaption className="px-4 py-3 text-sm text-charcoal/70">
-              Representative image. It is not a photo of a specific {brand.name} model.
+              Illustration for {brand.name}. It is not a photo of a specific model.
             </figcaption>
           </figure>
 
@@ -54,6 +54,14 @@ export default function BrandPage() {
             <p className="text-sm font-bold uppercase tracking-[0.25em] text-amber-deep">{category.title}</p>
             <h1 className="text-4xl font-black text-charcoal sm:text-5xl">{brand.name}</h1>
             <p className="text-lg text-charcoal/85">{brand.intro}</p>
+            {brand.askAbout && (
+              <div>
+                <h2 className="text-lg font-bold text-charcoal">Ask us about</h2>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-charcoal/85">
+                  {brand.askAbout.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </div>
+            )}
             <p className="font-semibold text-charcoal">Contact us for availability.</p>
             <div className="flex flex-wrap gap-3">
               <ButtonLink href={buildWhatsAppUrl(brandMessage({ ...brand, category }))} newTab variant="primary">

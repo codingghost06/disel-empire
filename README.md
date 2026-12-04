@@ -19,7 +19,8 @@ npm run preview      # preview the production build locally
 ## Edit content (no code changes needed for most updates)
 - `src/data/business.js`: shop name, address, phone, WhatsApp and map links.
 - `src/data/catalog.js`: categories, brands, and brand intro text. Add a brand by adding an entry to the `brands` list.
-- `public/images/`: artwork. Current images are **representative illustrations**, not photos of specific models. Replace them with real photos (keep the same file names, or update the paths in `catalog.js`) and update the alt text.
+- `public/images/`: artwork. Current images are **drawn illustrations**, not photos. To swap in photos, replace the file (keep the name or update the path in `catalog.js`) and update the alt text.
+- `scripts/generate-images.py`: regenerates the illustrations (`python3 scripts/generate-images.py`).
 
 ## Deploy (GitHub Pages)
 `npm run deploy` builds the site with the `/disel-empire/` base path and pushes `dist/` to the `gh-pages` branch.

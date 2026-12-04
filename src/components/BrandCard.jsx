@@ -9,8 +9,8 @@ export default function BrandCard({ brand, category }) {
     >
       <div className="aspect-[4/3] overflow-hidden bg-charcoal/5">
         <img
-          src={asset(category.image)}
-          alt={`${brand.name} ${category.noun === 'trucks' ? 'truck' : 'generator'}, representative image`}
+          src={asset(brand.image ?? category.image)}
+          alt={`${brand.name} ${category.noun === 'trucks' ? 'truck' : 'generator'} illustration`}
           loading="lazy"
           width="800"
           height="600"
